@@ -41,7 +41,10 @@ bool Stock::setStockUp() {
 
 		std::cout << line << "\n"; 
 
-		StockItem st()
+		loadStockItem(line); 
+
+
+
 		//_inputStream.getline(line, 20);
 
 		//while (_inputStream.getline(line, 20)) {
@@ -55,4 +58,15 @@ bool Stock::setStockUp() {
 
 	_inputStream.close(); 
 	return true; 
+}
+
+
+
+
+bool Stock :: loadStockItem(std::string stringItemData){
+
+	if (stringItemData.empty())
+		return false; 
+
+
 }
