@@ -20,7 +20,7 @@ private:
 
 public:
 
-	StockItem(std::string , float , int );
+	StockItem(std::string, float, int);
 	StockItem(std::string, float, int, int);
 
 	//Name

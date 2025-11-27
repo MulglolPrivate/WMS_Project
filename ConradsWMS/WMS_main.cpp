@@ -17,27 +17,23 @@ int main()
 
 
 
-    /*
-    while (true) {
+    //while (true) {
 
-        std::cout << "1. To set new stock items \n"; 
+    //    std::cout << "1. To set new stock items \n"; 
 
-        int action = std::stoi(getUserInput()); 
+    //    int action = std::stoi(getUserInput()); 
 
-        switch (action)
-        {
+    //    switch (action)
+    //    {
 
-        case 1: 
-            
-            break; 
+    //    case 1: 
+    //        mainStock.createNewStockItem(); 
+    //        break; 
 
-        default:
-            break;
-        }
-
-
-    }*/
-    
+    //    default:
+    //        break;
+    //    }
+    //}    
 }
 
 std::string getUserInput() {

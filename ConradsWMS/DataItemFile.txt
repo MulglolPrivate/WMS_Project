@@ -1,2 +1,2 @@
-12345 Apfel 3.00 2
-122 Magarine 1.22 1 		
+12345|Apfel|3.00|2
+122|Magarine|1.22|1 		

@@ -3,8 +3,6 @@
 #include "StockItems.h"
 
 
-std::map<int, StockItem> itemMap; 
-
 Stock::Stock() {
 	setStockUp(); 
 }
@@ -35,17 +33,20 @@ bool Stock::setStockUp() {
 
 	if (_inputStream.is_open()) {
 
+
 		std::string line = " ";
 
-		std::getline(_inputStream, line); 
+		while (_inputStream >> line) {
 
-		std::cout << line << "\n"; 
+			std::string number = line.substr(0, line.find(_seperatingSymbol));
+			std::string name = line.substr(1, line.find(_seperatingSymbol));
+			std::string price = line.substr(2, line.find(_seperatingSymbol));
+			std::string stockLevel = line.substr(3, line.find(_seperatingSymbol));
 
-		StockItem st()
-		//_inputStream.getline(line, 20);
+			StockItem st(name, std::stof(price), std::stoi(stockLevel));
 
-		//while (_inputStream.getline(line, 20)) {
-		//	std::cout << line << std::endl;
+			_itemMap.emplace(number, st); 
+		}
 	}
 	else
 	{
@@ -55,4 +56,14 @@ bool Stock::setStockUp() {
 
 	_inputStream.close(); 
 	return true; 
+}
+
+bool Stock::showAllStockItems() {
+
+	for (int i = 0; _itemMap.size() < i; i++) {
+		
+		StockItem StIt_cout = _itemMap.at(i); 
+	
+	}
+
 }
