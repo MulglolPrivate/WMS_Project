@@ -26,6 +26,7 @@ public:
 private:
 	bool setStockUp(); 
 	bool saveStockItem();
+	bool loadStockItem(std::string); 
 };
 
 #endif // !STOCK_H
